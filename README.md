@@ -21,3 +21,6 @@ Currently focused on software engineering, backend development, and building pro
 ## 🤝 Connect with Me
 - 🌐 Portfolio *(coming soon)*
 - 💼 LinkedIn *(coming soon)*
+
+---
+☕ Always learning. Always building.
